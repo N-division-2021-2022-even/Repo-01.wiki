@@ -5,13 +5,13 @@ We are trying to create a Stationary vending machine which will vend items like 
 ## Questions and Answers
 <html>
 <body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}-->
 
-Questions | Answers | Objective
+Questions | Answers | Objective/Function/Constraint
 -- | -- | --
 What type of vending machine do you want? | It should be Stationary items vending machine |  
-Do you want it to be fully automatic or semi automatic? | Fully automatic. | y
-What is the budget of your machine? | around 3000 |  
+Do you want it to be fully automatic or semi automatic? | Fully automatic. | Function
+What is the budget of your machine? | around 3000 | Constraint
 What is the expected dimension and capacity ? | 2ft*2ft*2ft |  
 How many compartments do you want? | 4(Pens,Pencils, erasers,markers) |  
 What shape do you want it to be? | Rectangular |  
