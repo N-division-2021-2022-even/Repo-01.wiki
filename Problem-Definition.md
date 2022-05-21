@@ -20,7 +20,7 @@ How do you  want its display? | LCD/Acrylic sheet | y
 What should be the color of the machine? | White |  
 Do you want it to produce bills? | No | Function
 Do you want to display the price of the items? | yes |  
-Do you want to alert the user after dispensing products. | Function |  
+Do you want to alert the user after dispensing products. | Yes |  Function
 
 <!--EndFragment-->
 </body>
