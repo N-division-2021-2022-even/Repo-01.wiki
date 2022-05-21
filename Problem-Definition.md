@@ -13,14 +13,14 @@ What type of vending machine do you want? | It should be Stationary items vendin
 Do you want it to be fully automatic or semi automatic? | Fully automatic. | Function
 What is the budget of your machine? | around 3000 | Constraint
 What is the expected dimension and capacity ? | 2ft*2ft*2ft |  
-How many compartments do you want? | 4(Pens,Pencils, erasers,markers) |  
+How many compartments do you want? | 4(Pens, Pencils, erasers, markers) |  
 What shape do you want it to be? | Rectangular |  
 Within how many days do you want it to be ready? | around 16 weeks |  
 How do you  want its display? | LCD/Acrylic sheet | y
-What should be the colour of the machine? | White |  
-Do you want it to produce bills? | No | y
+What should be the color of the machine? | White |  
+Do you want it to produce bills? | No | Function
 Do you want to display the price of the items? | yes |  
-Do you want to alert the user after dispensing products. | yes |  
+Do you want to alert the user after dispensing products. | Function |  
 
 <!--EndFragment-->
 </body>
