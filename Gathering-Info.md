@@ -38,3 +38,8 @@ URL: https://youtu.be/BHQBsswUeT0
 5. Attaching the electronic components
 6. Writing up the arduino code
 7. Final working model.
+
+## 2) 01FE21BEC190 Aryan Gathering information
+
+[Liquid.Vending.Machines (2).docx](https://github.com/N-division-2021-2022-even/Repo-01/files/8749503/Liquid.Vending.Machines.2.docx)
+
