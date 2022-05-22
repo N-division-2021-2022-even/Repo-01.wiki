@@ -1,4 +1,4 @@
- ## 1-> 01FE21BEC204 Gayatri Desai Gathering Pertinent Information ##
+ ## 1) 01FE21BEC204 Gayatri Desai Gathering Pertinent Information ##
 
 **Arduino based DIY vending machine**
 
